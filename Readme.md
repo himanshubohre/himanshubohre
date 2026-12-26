@@ -1,7 +1,7 @@
 #  Hi 👋, I'm Himanshu Bohre
 **A passionate Cloud Engineer || DevOps Engineer**
 
-- 🌱 **I’m currently learning:** AWS,Jenkin,Terraform,Docker,Kubernetes,python
+- 🌱 **I’m currently learning:** AWS,Jenkins,Terraform,Docker,Kubernetes,Python
 - 📫 **How to reach me:** himanshubohre21@gmail.com
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
